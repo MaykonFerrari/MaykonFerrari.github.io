@@ -1,13 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
 
 :root {
-    --cor-primaria: #181818;
-    --cor-secundaria:#E0E0E0;
-    --cor-terciaria: #AFCBFF;
-    --cor-hover: #B0BEC5;
+    --cor-primaria: #000000;
+    --cor-secundaria:#A69BB8;
+    --cor-terciaria: #104fa2;
+    --cor-hover: #332840;
 
-    --fonte-primaria: 'Krona One', sans-serif;
-    --fonte-secundaria: 'Montserrat', sans-serif;
+    --fonte-primaria: 'Outfit', sans-serif;
+    --fonte-secundaria: 'Oswald', sans-serif;
 }
 
 *{
@@ -17,8 +17,16 @@
 
 body{
     box-sizing: border-box;
-    background-color: var(--cor-primaria);
+    background: #0d0b12;
+    box-shadow: inset 0 0 120px rgba(139, 92, 246, 0,08);
     color: var(--cor-secundaria);
+}
+
+.divisor {
+    border: none;
+    height: 1px;
+    background: #332840;
+    margin: 15px 0;
 }
 
 .cabecalho {
@@ -41,7 +49,7 @@ body{
 .cabecalho__menu__link {
     font-family: var(--fonte-secundaria);
     font-size: 1.5rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--cor-terciaria);
     text-decoration: none;
 }
@@ -61,12 +69,14 @@ body{
 
 .apresentacao__conteudo__titulo{
     font-size: 2.25rem;
-    font-family: var(--fonte-primaria)
+    font-family: var(--fonte-primaria);
+    font-weight: 500;
 }
 
 .apresentacao__conteudo__texto{
     font-size: 1.5rem;
-    font-family: var(--fonte-secundaria)
+    font-family: var(--fonte-secundaria);
+    font-weight: 700;
 }
 
 .titulo-destaque{
@@ -83,7 +93,7 @@ body{
 
 .apresentacao__links__subtitulo {
     font-family: var(--fonte-primaria);
-    font-weight: 400;
+    font-weight: 500;
     font-size: 1.5rem;
 }
 
@@ -92,7 +102,7 @@ body{
     text-align: center;
     border-radius: 8px;
     font-size: 24px;
-    font-weight: 600;
+    font-weight: 700;
     padding: 21.5px 0;
     text-decoration: none;
     color: var(--cor-secundaria);
@@ -114,7 +124,7 @@ body{
     text-align: center;
     border-radius: 8px;
     font-size: 1.1rem;
-    font-weight: 600;
+    font-weight: 700;
     padding: 21.5px 0;
     text-decoration: none;
     color: var(--cor-secundaria);
@@ -129,7 +139,7 @@ body{
 
 .apresentacao__links__link_contato {
     font-family: var(--fonte-primaria);
-    font-weight: 400;
+    font-weight: 500;
     font-size: 1.5rem;
     display: flex;
     justify-content: center;
@@ -163,7 +173,7 @@ body{
 
 .linguagens_usadas {
     font-family: var(--fonte-primaria);
-    font-weight: 400;
+    font-weight: 500;
     font-size: 1.5rem;
     display: flex;
     justify-content: center;
@@ -190,30 +200,28 @@ body{
     margin-right: 5%;
 }
 
-.projetos_cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    padding: 40px;
-    justify-content: center;
-    height: 200px;
-    font-family: var(--fonte-secundaria);
-    flex-wrap: wrap;
-    display: flex;
-}
-
 .projetos_card {
-    background-color: #2a2a2a;
-    color: #fff;
+    background-color: #1C1728;
+    color: #F4F0FA;
     border-radius: 12px;
-    padding: 20px;
+    padding: 25px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     text-align: center;
     transition: transform 0.2s;
-    width: 240px;
-    flex-direction: column;
+    min-width: 0;
+    min-height: 550px;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+}
+
+.projetos_cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    padding: 40px;
+    font-family: var(--fonte-secundaria);
+    font-weight: 700;
+    color: #F4F0FA;
 }
 
 .projetos_card:hover {
@@ -222,20 +230,21 @@ body{
 
 .projetos_card img {
     width: 100%;
-    height: 180px;
+    height: 320px;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 15px;
 }
 
 .projetos_card h3 {
+    color: var(--cor-terciaria);
     margin: 10px 0;
     font-size: 1.5rem;
     font-weight: 1000;
 }
 
 .projetos_card p {
-    font-size: 0.75rem;
+    font-size: 1rem;
     color: #ccc;
     margin-bottom: 15px;
     text-align: left;
@@ -246,7 +255,7 @@ body{
     display: inline-block;
     padding: 10px 15px;
     justify-content: center;
-    color: white;
+    color: #A69BB8;
     text-decoration: none;
     border-radius: 8px;
     font-weight: bold;
@@ -254,17 +263,27 @@ body{
     flex-grow: 1;
 }
 
-.projetos_card a {
-    text-decoration: none;
-    color: var(--cor-hover);
-    background-color: black;
-    padding: 15px;
-    border-radius: 8px;
-    font-weight: 800;
+.projetos_botoes {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    gap: 10px;
+    justify-content: center;
     margin-top: auto;
+}
+
+.projetos_botoes a {
+    flex:1 ;
+    text-decoration: none;
+    color: #F4F0FA;
+    background-color: #6D28D9;
+    padding: 12px 8px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.projetos_botoes a:hover {
+    background-color: #8B5CF6;
 }
 
 .rodape {
@@ -274,7 +293,7 @@ body{
     text-align: center;
     font-size: 1.5rem;
     font-family: var(--fonte-secundaria);
-    font-weight: 400;
+    font-weight: 700;
 }
 
 @media (max-width: 660px) {
