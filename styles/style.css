@@ -15,11 +15,12 @@
     padding: 0;
 }
 
-body{
+body {
     box-sizing: border-box;
-    background: #0d0b12;
-    box-shadow: inset 0 0 120px rgba(139, 92, 246, 0,08);
+    background: #0D0B12;
+    box-shadow: inset 0 0 120px rgba(139, 92, 246, 0.08);
     color: var(--cor-secundaria);
+    min-height: 100vh;
 }
 
 .divisor {
@@ -245,21 +246,10 @@ body{
 
 .projetos_card p {
     font-size: 1rem;
-    color: #ccc;
-    margin-bottom: 15px;
-    text-align: left;
-    flex-grow: 1;
-}
-
-.projetos_card p {
-    display: inline-block;
-    padding: 10px 15px;
-    justify-content: center;
     color: #A69BB8;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: background-color 0.3s;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    text-align: left;
     flex-grow: 1;
 }
 
